@@ -26,15 +26,12 @@ I am a **Cybersecurity Specialist** with a foundation Health Informatics and han
 | SMB Enumeration & Exploitation | Nmap, Enum4Linux, SMBClient, Kali Linux | [Open SMB Shares Exploitation](https://github.com/FranklineO-sec/Exploiting-Open-SMB-Shares/blob/main/README.md) |
 | SQL Injection & Credential Analysis | SQLMap, Hashcat, Kali Linux | [SQL Injection & System Breach Simulation](https://github.com/FranklineO-sec/SQL-Injection-System-Breach-Simulation/blob/main/README.md) |
 | Network Traffic Analysis | Wireshark, TCP/IP Analysis, PCAP Investigation | [PCAP Traffic Analysis](https://github.com/FranklineO-sec/PCAP-File-Network-Traffic-Analysis/blob/main/README.md) |
-| Security Monitoring & Log Analysis | Splunk, IBM QRadar | Security Operations Labs |
 | Risk Assessment & Compliance | Risk Assessment Frameworks, Security Controls Evaluation | [Cyber Risk & Compliance Internship](https://github.com/FranklineO-sec/Excelerate-Cyber-Risk-Compliance) |
 
 
 ## ⚙️ Technical Toolkit
 
 ### 🔍 Security Monitoring & SIEM
-
-**Tools:** Splunk, IBM QRadar
 
 <div>
 <img src="https://img.shields.io/badge/Splunk-000000?style=flat-square&logo=splunk&logoColor=white" />
@@ -44,8 +41,6 @@ I am a **Cybersecurity Specialist** with a foundation Health Informatics and han
 ---
 
 ### 🌐 Network Analysis & Enumeration
-
-**Tools:** Wireshark, Nmap, Enum4Linux, SMBClient
 
 <div>
 <img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white" />
@@ -57,8 +52,6 @@ I am a **Cybersecurity Specialist** with a foundation Health Informatics and han
 ---
 
 ### 🎯 Vulnerability Assessment & Penetration Testing
-
-**Tools:** Kali Linux, Burp Suite, SQLMap, Nikto, Metasploit, Hashcat
 
 <div>
 <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white" />
@@ -73,8 +66,6 @@ I am a **Cybersecurity Specialist** with a foundation Health Informatics and han
 
 ### 🛡 Security Operations
 
-**Tools:** Splunk, IBM QRadar, Wireshark
-
 <div>
 <img src="https://img.shields.io/badge/Threat_Detection-DC143C?style=flat-square" />
 <img src="https://img.shields.io/badge/Incident_Response-0A66C2?style=flat-square" />
@@ -86,8 +77,6 @@ I am a **Cybersecurity Specialist** with a foundation Health Informatics and han
 
 ### 💻 Scripting & Automation
 
-**Tools:** Python
-
 <div>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
 </div>
@@ -95,8 +84,6 @@ I am a **Cybersecurity Specialist** with a foundation Health Informatics and han
 ---
 
 ### 🔐 Security Fundamentals
-
-**Knowledge Areas:** TCP/IP, OWASP Top 10, Vulnerability Management, Risk Assessment, Security Controls, Threat Modeling
 
 <div>
 <img src="https://img.shields.io/badge/TCP/IP-00599C?style=flat-square" />
