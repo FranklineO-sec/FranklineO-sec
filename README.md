@@ -22,7 +22,7 @@ I am a **Cybersecurity Specialist** with a foundation Health Informatics and han
 
 | Skill Area | Tools Used | Project |
 |------------|------------|----------|
-| Web Application Security Testing | SQLMap, Nikto, Metasploit, Kali Linux | [Web Server Misconfiguration Exploitation](https://github.com/FranklineO-sec/Exploiting-Web-Server-Misconfiguration/blob/main/README.md) |
+| Web Application Security Testing | Nmap, Nikto, Kali Linux | [Web Server Misconfiguration Exploitation](https://github.com/FranklineO-sec/Exploiting-Web-Server-Misconfiguration/blob/main/README.md) |
 | SMB Enumeration & Exploitation | Nmap, Enum4Linux, SMBClient, Kali Linux | [Open SMB Shares Exploitation](https://github.com/FranklineO-sec/Exploiting-Open-SMB-Shares/blob/main/README.md) |
 | SQL Injection & Credential Analysis | SQLMap, CrackStation, Kali Linux | [SQL Injection & System Breach Simulation](https://github.com/FranklineO-sec/SQL-Injection-System-Breach-Simulation/blob/main/README.md) |
 | Network Traffic Analysis | Wireshark, TCP/IP Analysis, PCAP Investigation | [PCAP Traffic Analysis](https://github.com/FranklineO-sec/PCAP-File-Network-Traffic-Analysis/blob/main/README.md) |
