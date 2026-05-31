@@ -8,7 +8,7 @@
 </a>  
 
 ## 👨‍💻 About Me  
-I am a **Cybersecurity Specialist** with a foundation Health Informatics and hands-on expertise across offensive and defensive security operations. My focus is on simulating attack scenarios, analyzing network traffic, and identifying vulnerabilities before adversaries do. Actively seeking a **SOC Analyst**, **Security Analyst** or **Junior Penetration Tester** role where I can deploy practical skills in threat detection, log analysis, and incident response to protect and build resilient digital environments.  
+I am a **Cybersecurity Specialist** with a foundation in Health Informatics and hands-on expertise across offensive and defensive security operations. My focus is on simulating attack scenarios, analyzing network traffic, and identifying vulnerabilities before adversaries do. Actively seeking a **SOC Analyst**, **Security Analyst** or **Junior Penetration Tester** role where I can deploy practical skills in threat detection, log analysis, and incident response to protect and build resilient digital environments.  
 
 ## 🎓 Education  
 - **BSc. Health Records and Information Management** – Kenyatta University (2018–2022)  
