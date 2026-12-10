@@ -2,22 +2,21 @@
 
 <a href="mailto:franc.otieno22@gmail.com"><img src="https://img.shields.io/badge/-Email-D14836?&style=for-the-badge&logo=gmail&logoColor=white" /></a>  
 <a href="https://www.credly.com/users/frankline-otieno.4bee4d61/badges#credly"><img src="https://img.shields.io/badge/-Credly-FF6B00?&style=for-the-badge&logo=credly&logoColor=white" />
-<a href="https://franklineo-sec.github.io/"><img src="https://img.shields.io/badge/-Blog-111111?&style=for-the-badge&logo=hugo&logoColor=white" />
-<a href="https://franklineo-sec.github.io/Portfolio/"><img src="https://img.shields.io/badge/-Portfolio-0078D4?&style=for-the-badge&logo=google-chrome&logoColor=white" />
+<a href="https://franklineo-sec.github.io/"><img src="https://img.shields.io/badge/-Portfolio-0078D4?&style=for-the-badge&logo=google-chrome&logoColor=white" />
 <a href="https://www.linkedin.com/in/frankline-otieno"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>  
 
 </a>  
 
 ## 👨‍💻 About Me  
-Cybersecurity Specialist with a Health Informatics background and hands-on experience in offensive and defensive security. Skilled in threat detection, vulnerability assessment, network analysis, and incident response. Seeking a SOC Analyst, Security Analyst, or Junior Penetration Tester role.  
+Cybersecurity Specialist with a Health Informatics background and hands-on experience in offensive and defensive security. Skilled in threat detection, vulnerability assessment, network analysis, and incident response. Seeking a SOC Analyst, Security Analyst or Health Informatics & Information Security Specialist role.  
 
 ## 🎓 Education  
 - **BSc. Health Records and Information Management** – Kenyatta University (2018–2022)  
 
 ## 📜 Certifications  
-- **Security Analyst** – Cyber Shujaa (Sep 2025-Dec 2025)  
-- **Cisco Ethical Hacker Track** – Cyber Shujaa (Jun 2025-Aug 2025)
-- **AI Career Essentials** - ALX Africa (May 2024-Jul 2024) 
+- **Security Analyst** – Cyber Shujaa (Graduated April 2026)  
+- **Cisco Ethical Hacker Track** – Cyber Shujaa (Graduated Aug 2025)
+- **AI Career Essentials** - ALX Africa (July 2024) 
 
 ## 🛠 Skills  
 
