@@ -15,7 +15,7 @@ Cybersecurity Specialist with a Health Informatics background and hands-on exper
 
 ## 📜 Certifications  
 - **Security Analyst** – Cyber Shujaa (Graduated April 2026)  
-- **Cisco Ethical Hacker Track** – Cyber Shujaa (Graduated Aug 2025)
+- **Cisco Ethical Hacker Track** – Cyber Shujaa (Graduated August 2025)
 - **AI Career Essentials** - ALX Africa (July 2024) 
 
 ## 🛠 Skills  
